@@ -1,0 +1,326 @@
+enable
+SW1#
+SW1#terminal length 0
+SW1#
+SW1#show interfaces status
+
+Port      Name               Status       Vlan       Duplex  Speed Type 
+Gi0/0                        connected    trunk        auto   auto unknown
+Gi0/1                        connected    trunk        auto   auto unknown
+Gi0/2                        connected    trunk        auto   auto unknown
+Gi0/3                        connected    trunk        auto   auto unknown
+Gi1/0                        connected    trunk        auto   auto unknown
+Gi1/1                        connected    trunk        auto   auto unknown
+Gi1/2                        connected    trunk        auto   auto unknown
+Gi1/3                        connected    trunk        auto   auto unknown
+Gi2/0                        notconnect   1            auto   auto unknown
+SW1#
+SW1#show interfaces trunk
+
+Port        Mode             Encapsulation  Status        Native vlan
+Gi0/0       on               802.1q         trunking      333
+Gi0/1       on               802.1q         trunking      333
+Gi0/2       on               802.1q         trunking      333
+Gi0/3       on               802.1q         trunking      333
+Gi1/0       on               802.1q         trunking      333
+Gi1/1       on               802.1q         trunking      333
+Gi1/2       on               802.1q         trunking      333
+Gi1/3       on               802.1q         trunking      333
+
+Port        Vlans allowed on trunk
+Gi0/0       20,333
+Gi0/1       20,333
+Gi0/2       20,333
+Gi0/3       20,333
+Gi1/0       20,333
+Gi1/1       20,333
+Gi1/2       20,333
+Gi1/3       20,333
+
+Port        Vlans allowed and active in management domain
+Gi0/0       20,333
+Gi0/1       20,333
+Gi0/2       20,333
+Gi0/3       20,333
+Gi1/0       20,333
+Gi1/1       20,333
+Gi1/2       20,333
+Gi1/3       20,333
+
+Port        Vlans in spanning tree forwarding state and not pruned
+Gi0/0       none
+Gi0/1       none
+Gi0/2       none
+Gi0/3       none
+Gi1/0       20,333
+Gi1/1       20,333
+Gi1/2       20,333
+Gi1/3       none
+SW1#
+SW1#show spanning-tree vlan 20
+
+VLAN0020
+  Spanning tree enabled protocol ieee
+  Root ID    Priority    32788
+             Address     0c06.da75.0000
+             Cost        4
+             Port        7 (GigabitEthernet1/2)
+             Hello Time   2 sec  Max Age 20 sec  Forward Delay 15 sec
+
+  Bridge ID  Priority    32788  (priority 32768 sys-id-ext 20)
+             Address     0ce4.24e0.0000
+             Hello Time   2 sec  Max Age 20 sec  Forward Delay 15 sec
+             Aging Time  15  sec
+
+Interface           Role Sts Cost      Prio.Nbr Type
+------------------- ---- --- --------- -------- --------------------------------
+Gi0/0               Altn BLK 4         128.1    Shr 
+Gi0/1               Altn BLK 4         128.2    Shr 
+Gi0/2               Desg LRN 4         128.3    Shr 
+Gi0/3               Desg LRN 4         128.4    Shr 
+Gi1/0               Desg FWD 4         128.5    Shr 
+Gi1/1               Desg FWD 4         128.6    Shr 
+Gi1/2               Root FWD 4         128.7    Shr 
+Gi1/3               Altn BLK 4         128.8    Shr 
+
+
+SW1#
+SW1#show spanning-tree vlan 333
+
+VLAN0333
+  Spanning tree enabled protocol ieee
+  Root ID    Priority    33101
+             Address     0c06.da75.0000
+             Cost        4
+             Port        7 (GigabitEthernet1/2)
+             Hello Time   2 sec  Max Age 20 sec  Forward Delay 15 sec
+
+  Bridge ID  Priority    33101  (priority 32768 sys-id-ext 333)
+             Address     0ce4.24e0.0000
+             Hello Time   2 sec  Max Age 20 sec  Forward Delay 15 sec
+             Aging Time  15  sec
+
+Interface           Role Sts Cost      Prio.Nbr Type
+------------------- ---- --- --------- -------- --------------------------------
+Gi0/0               Altn BLK 4         128.1    Shr 
+Gi0/1               Altn BLK 4         128.2    Shr 
+Gi0/2               Desg LRN 4         128.3    Shr 
+Gi0/3               Desg LRN 4         128.4    Shr 
+Gi1/0               Desg FWD 4         128.5    Shr 
+Gi1/1               Desg FWD 4         128.6    Shr 
+Gi1/2               Root FWD 4         128.7    Shr 
+Gi1/3               Altn BLK 4         128.8    Shr 
+
+
+SW1#
+SW1#show running-config
+Building configuration...
+
+Current configuration : 6349 bytes
+!
+! Last configuration change at 13:26:04 UTC Thu Dec 17 2026
+!
+version 15.0
+service timestamps debug datetime msec
+service timestamps log datetime msec
+no service password-encryption
+service compress-config
+!
+hostname SW1
+!
+boot-start-marker
+boot-end-marker
+!
+!
+!
+no aaa new-model
+!
+!
+!
+!
+!
+vtp domain CISCO-vIOS
+vtp mode transparent
+!
+!
+!
+ip cef
+no ipv6 cef
+!
+!
+!
+spanning-tree mode pvst
+spanning-tree extend system-id
+spanning-tree vlan 1 priority 4096
+!
+vlan internal allocation policy ascending
+!
+vlan 20 
+!
+vlan 100
+ name VLAN100
+!
+vlan 200,300,333 
+!
+! 
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+!
+interface GigabitEthernet0/0
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 333
+ switchport trunk allowed vlan 20,333
+ switchport mode trunk
+ media-type rj45
+ negotiation auto
+!
+interface GigabitEthernet0/1
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 333
+ switchport trunk allowed vlan 20,333
+ switchport mode trunk
+ media-type rj45
+ negotiation auto
+!
+interface GigabitEthernet0/2
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 333
+ switchport trunk allowed vlan 20,333
+ switchport mode trunk
+ media-type rj45
+ negotiation auto
+!
+interface GigabitEthernet0/3
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 333
+ switchport trunk allowed vlan 20,333
+ switchport mode trunk
+ media-type rj45
+ negotiation auto
+!
+interface GigabitEthernet1/0
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 333
+ switchport trunk allowed vlan 20,333
+ switchport mode trunk
+ media-type rj45
+ negotiation auto
+!
+interface GigabitEthernet1/1
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 333
+ switchport trunk allowed vlan 20,333
+ switchport mode trunk
+ media-type rj45
+ negotiation auto
+!
+interface GigabitEthernet1/2
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 333
+ switchport trunk allowed vlan 20,333
+ switchport mode trunk
+ media-type rj45
+ negotiation auto
+!
+interface GigabitEthernet1/3
+ switchport trunk encapsulation dot1q
+ switchport trunk native vlan 333
+ switchport trunk allowed vlan 20,333
+ switchport mode trunk
+ media-type rj45
+ negotiation auto
+!
+interface GigabitEthernet2/0
+ media-type rj45
+ negotiation auto
+!
+ip forward-protocol nd
+!
+no ip http server
+no ip http secure-server
+!
+!
+!
+!
+!
+!
+control-plane
+!
+banner exec ^C
+**************************************************************************
+* IOSv - Cisco Systems Confidential                                      *
+*                                                                        *
+* This software is provided as is without warranty for internal          *
+* development and testing purposes only under the terms of the Cisco     *
+* Early Field Trial agreement.  Under no circumstances may this software *
+* be used for production purposes or deployed in a production            *
+* environment.                                                           *
+*                                                                        *
+* By using the software, you agree to abide by the terms and conditions  *
+* of the Cisco Early Field Trial Agreement as well as the terms and      *
+* conditions of the Cisco End User License Agreement at                  *
+* http://www.cisco.com/go/eula                                           *
+*                                                                        *
+* Unauthorized use or distribution of this software is expressly         *
+* Prohibited.                                                            *
+**************************************************************************^C
+banner incoming ^C
+**************************************************************************
+* IOSv - Cisco Systems Confidential                                      *
+*                                                                        *
+* This software is provided as is without warranty for internal          *
+* development and testing purposes only under the terms of the Cisco     *
+* Early Field Trial agreement.  Under no circumstances may this software *
+* be used for production purposes or deployed in a production            *
+* environment.                                                           *
+*                                                                        *
+* By using the software, you agree to abide by the terms and conditions  *
+* of the Cisco Early Field Trial Agreement as well as the terms and      *
+* conditions of the Cisco End User License Agreement at                  *
+* http://www.cisco.com/go/eula                                           *
+*                                                                        *
+* Unauthorized use or distribution of this software is expressly         *
+* Prohibited.                                                            *
+**************************************************************************^C
+banner login ^C
+**************************************************************************
+* IOSv - Cisco Systems Confidential                                      *
+*                                                                        *
+* This software is provided as is without warranty for internal          *
+* development and testing purposes only under the terms of the Cisco     *
+* Early Field Trial agreement.  Under no circumstances may this software *
+* be used for production purposes or deployed in a production            *
+* environment.                                                           *
+*                                                                        *
+* By using the software, you agree to abide by the terms and conditions  *
+* of the Cisco Early Field Trial Agreement as well as the terms and      *
+* conditions of the Cisco End User License Agreement at                  *
+* http://www.cisco.com/go/eula                                           *
+*                                                                        *
+* Unauthorized use or distribution of this software is expressly         *
+* Prohibited.                                                            *
+**************************************************************************^C
+!
+line con 0
+ logging synchronous
+line aux 0
+line vty 0 4
+ logging synchronous
+ login
+line vty 5 15
+ logging synchronous
+ login
+!
+!
+end
+
+SW1#
+SW1#

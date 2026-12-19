@@ -1,0 +1,264 @@
+show ip
+
+NAME        : PC2[1]
+IP/MASK     : 192.168.10.12/24
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:01
+LPORT       : 23106
+RHOST:PORT  : 127.0.0.1:23107
+MTU         : 1500
+
+PC2> ping 192.168.10.13 -c 5
+
+84 bytes from 192.168.10.13 icmp_seq=1 ttl=64 time=14.119 ms
+84 bytes from 192.168.10.13 icmp_seq=2 ttl=64 time=15.786 ms
+84 bytes from 192.168.10.13 icmp_seq=3 ttl=64 time=9.098 ms
+84 bytes from 192.168.10.13 icmp_seq=4 ttl=64 time=21.485 ms
+84 bytes from 192.168.10.13 icmp_seq=5 ttl=64 time=9.012 ms
+
+PC2> ping 192.168.10.14 -c 5
+
+84 bytes from 192.168.10.14 icmp_seq=1 ttl=64 time=7.763 ms
+84 bytes from 192.168.10.14 icmp_seq=2 ttl=64 time=25.033 ms
+84 bytes from 192.168.10.14 icmp_seq=3 ttl=64 time=20.746 ms
+84 bytes from 192.168.10.14 icmp_seq=4 ttl=64 time=18.764 ms
+84 bytes from 192.168.10.14 icmp_seq=5 ttl=64 time=19.923 ms
+
+PC2> ping 192.168.10.15 -c 5
+
+84 bytes from 192.168.10.15 icmp_seq=1 ttl=64 time=25.543 ms
+84 bytes from 192.168.10.15 icmp_seq=2 ttl=64 time=23.748 ms
+84 bytes from 192.168.10.15 icmp_seq=3 ttl=64 time=20.677 ms
+84 bytes from 192.168.10.15 icmp_seq=4 ttl=64 time=14.650 ms
+84 bytes from 192.168.10.15 icmp_seq=5 ttl=64 time=26.992 ms
+
+PC2> ping 192.168.10.16 -c 5
+
+84 bytes from 192.168.10.16 icmp_seq=1 ttl=64 time=14.926 ms
+84 bytes from 192.168.10.16 icmp_seq=2 ttl=64 time=25.177 ms
+84 bytes from 192.168.10.16 icmp_seq=3 ttl=64 time=21.020 ms
+84 bytes from 192.168.10.16 icmp_seq=4 ttl=64 time=8.647 ms
+84 bytes from 192.168.10.16 icmp_seq=5 ttl=64 time=6.396 ms
+
+PC2> ping 192.168.10.11 -c 5
+
+84 bytes from 192.168.10.11 icmp_seq=1 ttl=64 time=11.645 ms
+84 bytes from 192.168.10.11 icmp_seq=2 ttl=64 time=12.866 ms
+84 bytes from 192.168.10.11 icmp_seq=3 ttl=64 time=1.822 ms
+84 bytes from 192.168.10.11 icmp_seq=4 ttl=64 time=1.503 ms
+84 bytes from 192.168.10.11 icmp_seq=5 ttl=64 time=10.365 ms
+
+PC2> 
+
+show ip
+
+NAME        : PC3[1]
+IP/MASK     : 192.168.10.13/24
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:02
+LPORT       : 23120
+RHOST:PORT  : 127.0.0.1:23121
+MTU         : 1500
+
+PC3> ping 192.168.10.14 -c 5
+
+84 bytes from 192.168.10.14 icmp_seq=1 ttl=64 time=3.501 ms
+84 bytes from 192.168.10.14 icmp_seq=2 ttl=64 time=4.810 ms
+84 bytes from 192.168.10.14 icmp_seq=3 ttl=64 time=2.980 ms
+84 bytes from 192.168.10.14 icmp_seq=4 ttl=64 time=6.483 ms
+84 bytes from 192.168.10.14 icmp_seq=5 ttl=64 time=3.165 ms
+
+PC3> ping 192.168.10.15 -c 5
+
+84 bytes from 192.168.10.15 icmp_seq=1 ttl=64 time=21.570 ms
+84 bytes from 192.168.10.15 icmp_seq=2 ttl=64 time=35.589 ms
+84 bytes from 192.168.10.15 icmp_seq=3 ttl=64 time=7.019 ms
+84 bytes from 192.168.10.15 icmp_seq=4 ttl=64 time=13.083 ms
+84 bytes from 192.168.10.15 icmp_seq=5 ttl=64 time=19.934 ms
+
+PC3> ping 192.168.10.16 -c 5
+
+84 bytes from 192.168.10.16 icmp_seq=1 ttl=64 time=14.340 ms
+84 bytes from 192.168.10.16 icmp_seq=2 ttl=64 time=18.484 ms
+84 bytes from 192.168.10.16 icmp_seq=3 ttl=64 time=11.654 ms
+84 bytes from 192.168.10.16 icmp_seq=4 ttl=64 time=13.637 ms
+84 bytes from 192.168.10.16 icmp_seq=5 ttl=64 time=13.639 ms
+
+PC3> ping 192.168.10.11 -c 5
+
+84 bytes from 192.168.10.11 icmp_seq=1 ttl=64 time=19.178 ms
+84 bytes from 192.168.10.11 icmp_seq=2 ttl=64 time=20.826 ms
+84 bytes from 192.168.10.11 icmp_seq=3 ttl=64 time=13.670 ms
+84 bytes from 192.168.10.11 icmp_seq=4 ttl=64 time=21.442 ms
+84 bytes from 192.168.10.11 icmp_seq=5 ttl=64 time=13.956 ms
+
+PC3> ping 192.168.10.12 -c 5
+
+84 bytes from 192.168.10.12 icmp_seq=1 ttl=64 time=20.119 ms
+84 bytes from 192.168.10.12 icmp_seq=2 ttl=64 time=17.609 ms
+84 bytes from 192.168.10.12 icmp_seq=3 ttl=64 time=13.059 ms
+84 bytes from 192.168.10.12 icmp_seq=4 ttl=64 time=32.544 ms
+84 bytes from 192.168.10.12 icmp_seq=5 ttl=64 time=19.337 ms
+
+PC3> 
+
+show ip
+
+NAME        : PC4[1]
+IP/MASK     : 192.168.10.14/24
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:03
+LPORT       : 23122
+RHOST:PORT  : 127.0.0.1:23123
+MTU         : 1500
+
+PC4> ping 192.168.10.15 -c 5
+
+84 bytes from 192.168.10.15 icmp_seq=1 ttl=64 time=8.718 ms
+84 bytes from 192.168.10.15 icmp_seq=2 ttl=64 time=19.250 ms
+84 bytes from 192.168.10.15 icmp_seq=3 ttl=64 time=11.871 ms
+84 bytes from 192.168.10.15 icmp_seq=4 ttl=64 time=30.575 ms
+84 bytes from 192.168.10.15 icmp_seq=5 ttl=64 time=25.093 ms
+
+PC4> ping 192.168.10.16 -c 5
+
+84 bytes from 192.168.10.16 icmp_seq=1 ttl=64 time=13.337 ms
+84 bytes from 192.168.10.16 icmp_seq=2 ttl=64 time=26.347 ms
+84 bytes from 192.168.10.16 icmp_seq=3 ttl=64 time=13.935 ms
+84 bytes from 192.168.10.16 icmp_seq=4 ttl=64 time=13.299 ms
+84 bytes from 192.168.10.16 icmp_seq=5 ttl=64 time=11.082 ms
+
+PC4> ping 192.168.10.11 -c 5
+
+84 bytes from 192.168.10.11 icmp_seq=1 ttl=64 time=11.444 ms
+84 bytes from 192.168.10.11 icmp_seq=2 ttl=64 time=16.400 ms
+84 bytes from 192.168.10.11 icmp_seq=3 ttl=64 time=13.523 ms
+84 bytes from 192.168.10.11 icmp_seq=4 ttl=64 time=11.470 ms
+84 bytes from 192.168.10.11 icmp_seq=5 ttl=64 time=19.713 ms
+
+PC4> ping 192.168.10.12 -c 5
+
+84 bytes from 192.168.10.12 icmp_seq=1 ttl=64 time=18.296 ms
+84 bytes from 192.168.10.12 icmp_seq=2 ttl=64 time=32.428 ms
+84 bytes from 192.168.10.12 icmp_seq=3 ttl=64 time=22.856 ms
+84 bytes from 192.168.10.12 icmp_seq=4 ttl=64 time=20.555 ms
+84 bytes from 192.168.10.12 icmp_seq=5 ttl=64 time=13.821 ms
+
+PC4> ping 192.168.10.13 -c 5
+
+84 bytes from 192.168.10.13 icmp_seq=1 ttl=64 time=11.071 ms
+84 bytes from 192.168.10.13 icmp_seq=2 ttl=64 time=5.967 ms
+84 bytes from 192.168.10.13 icmp_seq=3 ttl=64 time=5.631 ms
+84 bytes from 192.168.10.13 icmp_seq=4 ttl=64 time=5.056 ms
+84 bytes from 192.168.10.13 icmp_seq=5 ttl=64 time=3.824 ms
+
+PC4> 
+
+show ip
+
+NAME        : PC5[1]
+IP/MASK     : 192.168.10.15/24
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:04
+LPORT       : 23124
+RHOST:PORT  : 127.0.0.1:23125
+MTU         : 1500
+
+PC5> ping 192.168.10.16 -c 5
+
+84 bytes from 192.168.10.16 icmp_seq=1 ttl=64 time=3.779 ms
+84 bytes from 192.168.10.16 icmp_seq=2 ttl=64 time=3.828 ms
+84 bytes from 192.168.10.16 icmp_seq=3 ttl=64 time=1.888 ms
+84 bytes from 192.168.10.16 icmp_seq=4 ttl=64 time=1.403 ms
+84 bytes from 192.168.10.16 icmp_seq=5 ttl=64 time=3.672 ms
+
+PC5> ping 192.168.10.11 -c 5
+
+84 bytes from 192.168.10.11 icmp_seq=1 ttl=64 time=13.336 ms
+84 bytes from 192.168.10.11 icmp_seq=2 ttl=64 time=4.099 ms
+84 bytes from 192.168.10.11 icmp_seq=3 ttl=64 time=18.179 ms
+84 bytes from 192.168.10.11 icmp_seq=4 ttl=64 time=17.684 ms
+84 bytes from 192.168.10.11 icmp_seq=5 ttl=64 time=14.932 ms
+
+PC5> ping 192.168.10.12 -c 5
+
+84 bytes from 192.168.10.12 icmp_seq=1 ttl=64 time=12.810 ms
+84 bytes from 192.168.10.12 icmp_seq=2 ttl=64 time=23.594 ms
+84 bytes from 192.168.10.12 icmp_seq=3 ttl=64 time=25.711 ms
+84 bytes from 192.168.10.12 icmp_seq=4 ttl=64 time=26.851 ms
+84 bytes from 192.168.10.12 icmp_seq=5 ttl=64 time=24.419 ms
+
+PC5> ping 192.168.10.13 -c 5
+
+84 bytes from 192.168.10.13 icmp_seq=1 ttl=64 time=16.629 ms
+84 bytes from 192.168.10.13 icmp_seq=2 ttl=64 time=35.209 ms
+84 bytes from 192.168.10.13 icmp_seq=3 ttl=64 time=12.345 ms
+84 bytes from 192.168.10.13 icmp_seq=4 ttl=64 time=17.301 ms
+84 bytes from 192.168.10.13 icmp_seq=5 ttl=64 time=21.638 ms
+
+PC5> ping 192.168.10.14 -c 5
+
+84 bytes from 192.168.10.14 icmp_seq=1 ttl=64 time=25.619 ms
+84 bytes from 192.168.10.14 icmp_seq=2 ttl=64 time=21.380 ms
+84 bytes from 192.168.10.14 icmp_seq=3 ttl=64 time=11.307 ms
+84 bytes from 192.168.10.14 icmp_seq=4 ttl=64 time=19.518 ms
+84 bytes from 192.168.10.14 icmp_seq=5 ttl=64 time=20.823 ms
+
+PC5> 
+
+show ip
+
+NAME        : PC6[1]
+IP/MASK     : 192.168.10.16/24
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:05
+LPORT       : 23126
+RHOST:PORT  : 127.0.0.1:23127
+MTU         : 1500
+
+PC6> ping 192.168.10.11 -c 5
+
+84 bytes from 192.168.10.11 icmp_seq=1 ttl=64 time=9.724 ms
+84 bytes from 192.168.10.11 icmp_seq=2 ttl=64 time=21.888 ms
+84 bytes from 192.168.10.11 icmp_seq=3 ttl=64 time=16.330 ms
+84 bytes from 192.168.10.11 icmp_seq=4 ttl=64 time=14.934 ms
+84 bytes from 192.168.10.11 icmp_seq=5 ttl=64 time=17.597 ms
+
+PC6> ping 192.168.10.12 -c 5
+
+84 bytes from 192.168.10.12 icmp_seq=1 ttl=64 time=19.836 ms
+84 bytes from 192.168.10.12 icmp_seq=2 ttl=64 time=25.359 ms
+84 bytes from 192.168.10.12 icmp_seq=3 ttl=64 time=9.680 ms
+84 bytes from 192.168.10.12 icmp_seq=4 ttl=64 time=17.712 ms
+84 bytes from 192.168.10.12 icmp_seq=5 ttl=64 time=20.938 ms
+
+PC6> ping 192.168.10.13 -c 5
+
+84 bytes from 192.168.10.13 icmp_seq=1 ttl=64 time=7.755 ms
+84 bytes from 192.168.10.13 icmp_seq=2 ttl=64 time=8.417 ms
+84 bytes from 192.168.10.13 icmp_seq=3 ttl=64 time=15.120 ms
+84 bytes from 192.168.10.13 icmp_seq=4 ttl=64 time=21.127 ms
+84 bytes from 192.168.10.13 icmp_seq=5 ttl=64 time=18.221 ms
+
+PC6> ping 192.168.10.14 -c 5
+
+84 bytes from 192.168.10.14 icmp_seq=1 ttl=64 time=13.733 ms
+84 bytes from 192.168.10.14 icmp_seq=2 ttl=64 time=32.461 ms
+84 bytes from 192.168.10.14 icmp_seq=3 ttl=64 time=26.150 ms
+84 bytes from 192.168.10.14 icmp_seq=4 ttl=64 time=13.777 ms
+84 bytes from 192.168.10.14 icmp_seq=5 ttl=64 time=15.773 ms
+
+PC6> ping 192.168.10.15 -c 5
+
+84 bytes from 192.168.10.15 icmp_seq=1 ttl=64 time=2.799 ms
+84 bytes from 192.168.10.15 icmp_seq=2 ttl=64 time=7.311 ms
+84 bytes from 192.168.10.15 icmp_seq=3 ttl=64 time=3.132 ms
+84 bytes from 192.168.10.15 icmp_seq=4 ttl=64 time=7.279 ms
+84 bytes from 192.168.10.15 icmp_seq=5 ttl=64 time=11.437 ms
+
+PC6> 

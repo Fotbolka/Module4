@@ -1,0 +1,41 @@
+enable
+R1#terminal length 0
+R1#show ip interface brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                10.0.0.1        YES manual up                    up      
+Ethernet0/1                172.16.15.1     YES manual up                    up      
+Ethernet0/2                unassigned      YES unset  administratively down down    
+Ethernet0/3                unassigned      YES unset  administratively down down    
+R1#show ip rip database
+10.0.0.0/8    auto-summary
+10.0.0.0/29    redistributed
+    [2] via 0.0.0.0, 
+10.0.3.0/24    redistributed
+    [2] via 10.0.0.2, from 2.2.2.2, 
+10.0.4.0/24    redistributed
+    [2] via 10.0.0.3, from 3.3.3.3, 
+10.0.5.0/24    redistributed
+    [2] via 10.0.0.3, from 3.3.3.3, 
+10.0.26.0/30    redistributed
+    [2] via 10.0.0.2, from 2.2.2.2, 
+10.0.37.0/30    redistributed
+    [2] via 10.0.0.3, from 3.3.3.3, 
+10.0.38.0/30    redistributed
+    [2] via 10.0.0.3, from 3.3.3.3, 
+10.0.67.0/30    redistributed
+    [2] via 10.0.0.3, from 3.3.3.3, 
+    [2] via 10.0.0.2, from 2.2.2.2, 
+172.16.0.0/16    auto-summary
+172.16.1.0/24
+    [2] via 172.16.15.2, 00:00:05, Ethernet0/1
+172.16.2.0/24
+    [1] via 172.16.15.2, 00:00:05, Ethernet0/1
+172.16.15.0/30    directly connected, Ethernet0/1
+172.16.45.0/30
+    [1] via 172.16.15.2, 00:00:05, Ethernet0/1
+R1#show ip ospf neighbor
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+2.2.2.2           1   FULL/DROTHER    00:00:31    10.0.0.2        Ethernet0/0
+3.3.3.3           1   FULL/DR         00:00:33    10.0.0.3        Ethernet0/0
+R1#

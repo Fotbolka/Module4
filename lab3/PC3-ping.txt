@@ -1,0 +1,23 @@
+ping 192.168.10.15 -c 2
+
+84 bytes from 192.168.10.15 icmp_seq=1 ttl=64 time=4.430 ms
+84 bytes from 192.168.10.15 icmp_seq=2 ttl=64 time=18.188 ms
+
+PC3> ping 192.168.10.11 -c 2
+
+84 bytes from 192.168.10.11 icmp_seq=1 ttl=64 time=15.279 ms
+84 bytes from 192.168.10.11 icmp_seq=2 ttl=64 time=8.718 ms
+
+PC3> ping 192.168.10.14 -c 2
+
+host (192.168.10.14) not reachable
+
+PC3> ping 192.168.10.16 -c 2
+
+host (192.168.10.16) not reachable
+
+PC3> ping 192.168.10.12 -c 2
+
+host (192.168.10.12) not reachable
+
+PC3> 

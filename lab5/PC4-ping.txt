@@ -1,0 +1,36 @@
+show ip
+
+NAME        : PC4[1]
+IP/MASK     : 10.0.4.10/24
+GATEWAY     : 10.0.4.1
+DNS         : 
+MAC         : 00:50:79:66:68:03
+LPORT       : 25442
+RHOST:PORT  : 127.0.0.1:25443
+MTU         : 1500
+
+PC4> ping 10.0.5.10 -c 3
+
+84 bytes from 10.0.5.10 icmp_seq=1 ttl=61 time=41.047 ms
+84 bytes from 10.0.5.10 icmp_seq=2 ttl=61 time=37.738 ms
+84 bytes from 10.0.5.10 icmp_seq=3 ttl=61 time=37.018 ms
+
+PC4> ping 172.16.1.10 -c 3
+
+84 bytes from 172.16.1.10 icmp_seq=1 ttl=59 time=54.743 ms
+84 bytes from 172.16.1.10 icmp_seq=2 ttl=59 time=71.702 ms
+84 bytes from 172.16.1.10 icmp_seq=3 ttl=59 time=60.886 ms
+
+PC4> ping 172.16.2.10 -c 3
+
+84 bytes from 172.16.2.10 icmp_seq=1 ttl=60 time=51.502 ms
+84 bytes from 172.16.2.10 icmp_seq=2 ttl=60 time=42.042 ms
+84 bytes from 172.16.2.10 icmp_seq=3 ttl=60 time=53.847 ms
+
+PC4> ping 10.0.3.10 -c 3
+
+84 bytes from 10.0.3.10 icmp_seq=1 ttl=62 time=29.359 ms
+84 bytes from 10.0.3.10 icmp_seq=2 ttl=62 time=33.498 ms
+84 bytes from 10.0.3.10 icmp_seq=3 ttl=62 time=27.229 ms
+
+PC4> 

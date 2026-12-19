@@ -1,0 +1,36 @@
+show ip
+
+NAME        : PC3[1]
+IP/MASK     : 10.0.3.10/24
+GATEWAY     : 10.0.3.1
+DNS         : 
+MAC         : 00:50:79:66:68:02
+LPORT       : 25440
+RHOST:PORT  : 127.0.0.1:25441
+MTU         : 1500
+
+PC3> ping 10.0.4.10 -c 3
+
+84 bytes from 10.0.4.10 icmp_seq=1 ttl=62 time=23.159 ms
+84 bytes from 10.0.4.10 icmp_seq=2 ttl=62 time=23.808 ms
+84 bytes from 10.0.4.10 icmp_seq=3 ttl=62 time=34.141 ms
+
+PC3> ping 10.0.5.10 -c 3
+
+84 bytes from 10.0.5.10 icmp_seq=1 ttl=60 time=51.339 ms
+84 bytes from 10.0.5.10 icmp_seq=2 ttl=60 time=60.075 ms
+84 bytes from 10.0.5.10 icmp_seq=3 ttl=60 time=40.697 ms
+
+PC3> ping 172.16.1.10 -c 3
+
+84 bytes from 172.16.1.10 icmp_seq=1 ttl=59 time=60.465 ms
+84 bytes from 172.16.1.10 icmp_seq=2 ttl=59 time=51.852 ms
+84 bytes from 172.16.1.10 icmp_seq=3 ttl=59 time=64.778 ms
+
+PC3> ping 172.16.2.10 -c 3
+
+84 bytes from 172.16.2.10 icmp_seq=1 ttl=60 time=43.120 ms
+84 bytes from 172.16.2.10 icmp_seq=2 ttl=60 time=47.297 ms
+84 bytes from 172.16.2.10 icmp_seq=3 ttl=60 time=57.614 ms
+
+PC3> 

@@ -1,0 +1,54 @@
+enable
+R2#terminal length 0
+R2#show ip interface brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                10.0.0.2        YES manual up                    up      
+Ethernet0/1                unassigned      YES unset  administratively down down    
+Ethernet0/2                unassigned      YES unset  administratively down down    
+Ethernet0/3                unassigned      YES unset  administratively down down    
+R2#show ip route
+Codes: C - connected, S - static, R - RIP, M - mobile, B - BGP
+       D - EIGRP, EX - EIGRP external, O - OSPF, IA - OSPF inter area 
+       N1 - OSPF NSSA external type 1, N2 - OSPF NSSA external type 2
+       E1 - OSPF external type 1, E2 - OSPF external type 2
+       i - IS-IS, su - IS-IS summary, L1 - IS-IS level-1, L2 - IS-IS level-2
+       ia - IS-IS inter area, * - candidate default, U - per-user static route
+       o - ODR, P - periodic downloaded static route
+
+Gateway of last resort is not set
+
+S    192.168.10.0/24 [1/0] via 10.0.0.1
+S    192.168.20.0/24 [1/0] via 10.0.0.1
+     10.0.0.0/30 is subnetted, 1 subnets
+C       10.0.0.0 is directly connected, Ethernet0/0
+R2#show ip dhcp binding
+Bindings from all pools not associated with VRF:
+IP address          Client-ID/     Lease expiration        Type
+    Hardware address/
+    User name
+192.168.10.11       0100.5079.6668.00       Mar 02 2002 12:02 AM    Automatic
+192.168.10.12       0100.5079.6668.01       Mar 02 2002 12:02 AM    Automatic
+192.168.20.11       0100.5079.6668.02       Mar 02 2002 12:02 AM    Automatic
+192.168.20.12       0100.5079.6668.03       Mar 02 2002 12:02 AM    Automatic
+R2#show ip dhcp pool
+
+Pool LAN1 :
+ Utilization mark (high/low)    : 100 / 0
+ Subnet size (first/next)       : 0 / 0 
+ Total addresses                : 254
+ Leased addresses               : 2
+ Pending event                  : none
+ 1 subnet is currently in the pool :
+ Current index        IP address range                    Leased addresses
+ 192.168.10.13        192.168.10.1     - 192.168.10.254    2
+
+Pool LAN2 :
+ Utilization mark (high/low)    : 100 / 0
+ Subnet size (first/next)       : 0 / 0 
+ Total addresses                : 254
+ Leased addresses               : 2
+ Pending event                  : none
+ 1 subnet is currently in the pool :
+ Current index        IP address range                    Leased addresses
+ 192.168.20.13        192.168.20.1     - 192.168.20.254    2
+R2#

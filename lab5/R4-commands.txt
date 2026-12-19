@@ -1,0 +1,19 @@
+enable
+configure terminal
+hostname R4
+interface Ethernet0/0
+ip address 172.16.45.1 255.255.255.252
+no shutdown
+exit
+interface Ethernet0/1
+ip address 172.16.1.1 255.255.255.0
+no shutdown
+exit
+router rip
+version 2
+no auto-summary
+network 172.16.0.0
+passive-interface Ethernet0/1
+exit
+end
+write memory

@@ -1,0 +1,22 @@
+configure terminal
+hostname SW2
+vlan 20
+exit
+vlan 333
+exit
+interface range GigabitEthernet0/0 - 3
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk native vlan 333
+switchport trunk allowed vlan 20,333
+no shutdown
+exit
+interface range GigabitEthernet1/0 - 3
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk native vlan 333
+switchport trunk allowed vlan 20,333
+no shutdown
+exit
+end
+write memory

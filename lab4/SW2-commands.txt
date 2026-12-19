@@ -1,0 +1,13 @@
+enable
+configure terminal
+hostname SW2
+vlan 20
+name LAN2
+exit
+interface range GigabitEthernet0/0 - 2
+switchport mode access
+switchport access vlan 20
+spanning-tree portfast
+no shutdown
+end
+write memory

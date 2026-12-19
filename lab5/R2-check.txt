@@ -1,0 +1,15 @@
+enable
+R2#terminal length 0
+R2#show ip interface brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                10.0.0.2        YES manual up                    up      
+Ethernet0/1                10.0.26.1       YES manual up                    up      
+Ethernet0/2                unassigned      YES unset  administratively down down    
+Ethernet0/3                unassigned      YES unset  administratively down down    
+R2#show ip ospf neighbor
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+1.1.1.1           1   FULL/BDR        00:00:30    10.0.0.1        Ethernet0/0
+3.3.3.3           1   FULL/DR         00:00:33    10.0.0.3        Ethernet0/0
+6.6.6.6           1   FULL/DR         00:00:39    10.0.26.2       Ethernet0/1
+R2#

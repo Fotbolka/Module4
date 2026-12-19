@@ -1,0 +1,13 @@
+enable
+configure terminal
+hostname SW1
+vlan 10
+name LAN1
+exit
+interface range GigabitEthernet0/0 - 2
+switchport mode access
+switchport access vlan 10
+spanning-tree portfast
+no shutdown
+end
+write memory

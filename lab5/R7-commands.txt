@@ -1,0 +1,24 @@
+enable
+configure terminal
+hostname R7
+interface Ethernet0/0
+ip address 10.0.37.2 255.255.255.252
+no shutdown
+exit
+interface Ethernet0/1
+ip address 10.0.67.2 255.255.255.252
+no shutdown
+exit
+interface Ethernet0/2
+ip address 10.0.4.1 255.255.255.0
+no shutdown
+exit
+router ospf 1
+router-id 7.7.7.7
+network 10.0.37.2 0.0.0.0 area 2
+network 10.0.67.2 0.0.0.0 area 2
+network 10.0.4.1 0.0.0.0 area 2
+passive-interface Ethernet0/2
+exit
+end
+write memory

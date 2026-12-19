@@ -1,0 +1,32 @@
+enable
+R8#terminal length 0
+R8#show ip interface brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                10.0.38.2       YES manual up                    up      
+Ethernet0/1                10.0.5.1        YES manual up                    up      
+Ethernet0/2                unassigned      YES unset  administratively down down    
+Ethernet0/3                unassigned      YES unset  administratively down down    
+R8#show ip ospf neighbor
+
+Neighbor ID     Pri   State           Dead Time   Address         Interface
+3.3.3.3           1   FULL/BDR        00:00:31    10.0.38.1       Ethernet0/0
+R8#show ip ospf database
+
+            OSPF Router with ID (8.8.8.8) (Process ID 1)
+
+Router Link States (Area 1)
+
+Link ID         ADV Router      Age         Seq#       Checksum Link count
+3.3.3.3         3.3.3.3         48          0x80000002 0x00E6C7 1
+8.8.8.8         8.8.8.8         47          0x80000002 0x002D30 2
+
+Net Link States (Area 1)
+
+Link ID         ADV Router      Age         Seq#       Checksum
+10.0.38.2       8.8.8.8         47          0x80000001 0x002898
+
+Summary Net Link States (Area 1)
+
+Link ID         ADV Router      Age         Seq#       Checksum
+0.0.0.0         3.3.3.3         98          0x80000001 0x0057DA
+R8#

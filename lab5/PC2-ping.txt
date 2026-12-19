@@ -1,0 +1,36 @@
+show ip
+
+NAME        : PC2[1]
+IP/MASK     : 172.16.2.10/24
+GATEWAY     : 172.16.2.1
+DNS         : 
+MAC         : 00:50:79:66:68:01
+LPORT       : 25438
+RHOST:PORT  : 127.0.0.1:25439
+MTU         : 1500
+
+PC2> ping 10.0.3.10 -c 3
+
+84 bytes from 10.0.3.10 icmp_seq=1 ttl=60 time=42.721 ms
+84 bytes from 10.0.3.10 icmp_seq=2 ttl=60 time=51.219 ms
+84 bytes from 10.0.3.10 icmp_seq=3 ttl=60 time=44.941 ms
+
+PC2> ping 10.0.4.10 -c 3
+
+84 bytes from 10.0.4.10 icmp_seq=1 ttl=60 time=46.332 ms
+84 bytes from 10.0.4.10 icmp_seq=2 ttl=60 time=57.378 ms
+84 bytes from 10.0.4.10 icmp_seq=3 ttl=60 time=67.877 ms
+
+PC2> ping 10.0.5.10 -c 3
+
+84 bytes from 10.0.5.10 icmp_seq=1 ttl=60 time=47.787 ms
+84 bytes from 10.0.5.10 icmp_seq=2 ttl=60 time=44.153 ms
+84 bytes from 10.0.5.10 icmp_seq=3 ttl=60 time=62.030 ms
+
+PC2> ping 172.16.1.10 -c 3
+
+84 bytes from 172.16.1.10 icmp_seq=1 ttl=62 time=31.146 ms
+84 bytes from 172.16.1.10 icmp_seq=2 ttl=62 time=30.111 ms
+84 bytes from 172.16.1.10 icmp_seq=3 ttl=62 time=20.430 ms
+
+PC2> 

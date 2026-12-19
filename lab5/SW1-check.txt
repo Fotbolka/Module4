@@ -1,0 +1,52 @@
+*Dec 17 14:30:39.343: %GRUB-5-CONFIG_WRITTEN: GRUB configuration was written to disk successfully.
+SW1#
+SW1#
+SW1#
+SW1#enable
+SW1#
+SW1#terminal length 0
+SW1#
+SW1#show ip interface brief
+Interface              IP-Address      OK? Method Status                Protocol
+GigabitEthernet0/0     unassigned      YES unset  up                    up      
+GigabitEthernet0/1     unassigned      YES unset  up                    up      
+GigabitEthernet0/2     unassigned      YES unset  up                    up      
+GigabitEthernet0/3     unassigned      YES unset  down                  down    
+GigabitEthernet1/0     unassigned      YES unset  down                  down    
+GigabitEthernet1/1     unassigned      YES unset  down                  down    
+GigabitEthernet1/2     unassigned      YES unset  down                  down    
+GigabitEthernet1/3     unassigned      YES unset  down                  down    
+Vlan100                10.0.0.4        YES manual up                    up      
+SW1#
+SW1#show interfaces status
+
+Port      Name               Status       Vlan       Duplex  Speed Type 
+Gi0/0                        connected    100          auto   auto unknown
+Gi0/1                        connected    100          auto   auto unknown
+Gi0/2                        connected    100          auto   auto unknown
+Gi0/3                        notconnect   1            auto   auto unknown
+Gi1/0                        notconnect   1            auto   auto unknown
+Gi1/1                        notconnect   1            auto   auto unknown
+Gi1/2                        notconnect   1            auto   auto unknown
+Gi1/3                        notconnect   1            auto   auto unknown
+SW1#
+SW1#show vlan brief
+
+VLAN Name                             Status    Ports
+---- -------------------------------- --------- -------------------------------
+1    default                          active    Gi0/3, Gi1/0, Gi1/1, Gi1/2
+                                                Gi1/3
+100  BACKBONE                         active    Gi0/0, Gi0/1, Gi0/2
+200  VLAN0200                         active    
+300  VLAN0300                         active    
+1002 fddi-default                     act/unsup 
+1003 trcrf-default                    act/unsup 
+1004 fddinet-default                  act/unsup 
+1005 trbrf-default                    act/unsup 
+SW1#
+SW1#ping 10.0.0.1
+Type escape sequence to abort.
+Sending 5, 100-byte ICMP Echos to 10.0.0.1, timeout is 2 seconds:
+!!!!!
+Success rate is 100 percent (5/5), round-trip min/avg/max = 522/737/1469 ms
+SW1#

@@ -1,0 +1,214 @@
+show ip
+
+NAME        : PC1[1]
+IP/MASK     : 192.168.10.11/24
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:00
+LPORT       : 25234
+RHOST:PORT  : 127.0.0.1:25235
+MTU         : 1500
+
+PC1> ping 192.168.10.13 -c 2
+
+84 bytes from 192.168.10.13 icmp_seq=1 ttl=64 time=5.817 ms
+84 bytes from 192.168.10.13 icmp_seq=2 ttl=64 time=15.812 ms
+
+PC1> ping 192.168.10.15 -c 2
+
+84 bytes from 192.168.10.15 icmp_seq=1 ttl=64 time=10.303 ms
+84 bytes from 192.168.10.15 icmp_seq=2 ttl=64 time=10.308 ms
+
+PC1> ping 192.168.10.12 -c 2
+
+host (192.168.10.12) not reachable
+
+PC1> ping 192.168.10.14 -c 2
+
+host (192.168.10.14) not reachable
+
+PC1> ping 192.168.10.16 -c 2
+
+host (192.168.10.16) not reachable
+
+PC1> 
+
+
+show ip
+
+NAME        : PC2[1]
+IP/MASK     : 192.168.10.12/24
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:01
+LPORT       : 25260
+RHOST:PORT  : 127.0.0.1:25261
+MTU         : 1500
+
+PC2> ping 192.168.10.14 -c 2
+
+84 bytes from 192.168.10.14 icmp_seq=1 ttl=64 time=3.607 ms
+84 bytes from 192.168.10.14 icmp_seq=2 ttl=64 time=4.274 ms
+
+PC2> ping 192.168.10.16 -c 2
+
+84 bytes from 192.168.10.16 icmp_seq=1 ttl=64 time=13.109 ms
+84 bytes from 192.168.10.16 icmp_seq=2 ttl=64 time=16.480 ms
+
+PC2> ping 192.168.10.13 -c 2
+
+host (192.168.10.13) not reachable
+
+PC2> ping 192.168.10.15 -c 2
+
+host (192.168.10.15) not reachable
+
+PC2> ping 192.168.10.11 -c 2
+
+host (192.168.10.11) not reachable
+
+PC2> 
+
+
+show ip
+
+NAME        : PC3[1]
+IP/MASK     : 192.168.10.13/24
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:02
+LPORT       : 25262
+RHOST:PORT  : 127.0.0.1:25263
+MTU         : 1500
+
+PC3> ping 192.168.10.15 -c 2
+
+84 bytes from 192.168.10.15 icmp_seq=1 ttl=64 time=4.653 ms
+84 bytes from 192.168.10.15 icmp_seq=2 ttl=64 time=14.906 ms
+
+PC3> ping 192.168.10.11 -c 2
+
+84 bytes from 192.168.10.11 icmp_seq=1 ttl=64 time=14.419 ms
+84 bytes from 192.168.10.11 icmp_seq=2 ttl=64 time=6.835 ms
+
+PC3> ping 192.168.10.14 -c 2
+
+host (192.168.10.14) not reachable
+
+PC3> ping 192.168.10.16 -c 2
+
+host (192.168.10.16) not reachable
+
+PC3> ping 192.168.10.12 -c 2
+
+host (192.168.10.12) not reachable
+
+PC3> 
+
+
+show ip
+
+NAME        : PC4[1]
+IP/MASK     : 192.168.10.14/24
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:03
+LPORT       : 25264
+RHOST:PORT  : 127.0.0.1:25265
+MTU         : 1500
+
+PC4> ping 192.168.10.16 -c 2
+
+84 bytes from 192.168.10.16 icmp_seq=1 ttl=64 time=5.689 ms
+84 bytes from 192.168.10.16 icmp_seq=2 ttl=64 time=3.028 ms
+
+PC4> ping 192.168.10.12 -c 2
+
+84 bytes from 192.168.10.12 icmp_seq=1 ttl=64 time=14.595 ms
+84 bytes from 192.168.10.12 icmp_seq=2 ttl=64 time=10.772 ms
+
+PC4> ping 192.168.10.15 -c 2
+
+host (192.168.10.15) not reachable
+
+PC4> ping 192.168.10.11 -c 2
+
+host (192.168.10.11) not reachable
+
+PC4> ping 192.168.10.13 -c 2
+
+host (192.168.10.13) not reachable
+
+PC4> 
+
+
+show ip
+
+NAME        : PC5[1]
+IP/MASK     : 192.168.10.15/24
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:04
+LPORT       : 25266
+RHOST:PORT  : 127.0.0.1:25267
+MTU         : 1500
+
+PC5> ping 192.168.10.11 -c 2
+
+84 bytes from 192.168.10.11 icmp_seq=1 ttl=64 time=14.949 ms
+84 bytes from 192.168.10.11 icmp_seq=2 ttl=64 time=5.941 ms
+
+PC5> ping 192.168.10.13 -c 2
+
+84 bytes from 192.168.10.13 icmp_seq=1 ttl=64 time=7.582 ms
+84 bytes from 192.168.10.13 icmp_seq=2 ttl=64 time=15.219 ms
+
+PC5> ping 192.168.10.16 -c 2
+
+host (192.168.10.16) not reachable
+
+PC5> ping 192.168.10.12 -c 2
+
+host (192.168.10.12) not reachable
+
+PC5> ping 192.168.10.14 -c 2
+
+host (192.168.10.14) not reachable
+
+PC5> 
+
+
+show ip
+
+NAME        : PC6[1]
+IP/MASK     : 192.168.10.16/24
+GATEWAY     : 0.0.0.0
+DNS         : 
+MAC         : 00:50:79:66:68:05
+LPORT       : 25268
+RHOST:PORT  : 127.0.0.1:25269
+MTU         : 1500
+
+PC6> ping 192.168.10.12 -c 2
+
+84 bytes from 192.168.10.12 icmp_seq=1 ttl=64 time=17.710 ms
+84 bytes from 192.168.10.12 icmp_seq=2 ttl=64 time=21.159 ms
+
+PC6> ping 192.168.10.14 -c 2
+
+84 bytes from 192.168.10.14 icmp_seq=1 ttl=64 time=4.235 ms
+84 bytes from 192.168.10.14 icmp_seq=2 ttl=64 time=11.081 ms
+
+PC6> ping 192.168.10.11 -c 2
+
+host (192.168.10.11) not reachable
+
+PC6> ping 192.168.10.13 -c 2
+
+host (192.168.10.13) not reachable
+
+PC6> ping 192.168.10.15 -c 2
+
+host (192.168.10.15) not reachable
+
+PC6> 

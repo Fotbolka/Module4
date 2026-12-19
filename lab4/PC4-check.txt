@@ -1,0 +1,46 @@
+ip dhcp
+DDORA IP 192.168.20.12/24 GW 192.168.20.1
+
+PC4> show ip
+
+NAME        : PC4[1]
+IP/MASK     : 192.168.20.12/24
+GATEWAY     : 192.168.20.1
+DNS         : 
+DHCP SERVER : 10.0.0.2
+DHCP LEASE  : 86394, 86400/43200/75600
+MAC         : 00:50:79:66:68:03
+LPORT       : 25330
+RHOST:PORT  : 127.0.0.1:25331
+MTU         : 1500
+
+PC4>
+save
+Saving startup configuration to startup.vpc
+.  done
+
+PC4> ping 192.168.10.11 -c 3
+
+84 bytes from 192.168.10.11 icmp_seq=1 ttl=63 time=28.763 ms
+84 bytes from 192.168.10.11 icmp_seq=2 ttl=63 time=13.108 ms
+84 bytes from 192.168.10.11 icmp_seq=3 ttl=63 time=16.560 ms
+
+PC4> ping 192.168.10.12 -c 3
+
+84 bytes from 192.168.10.12 icmp_seq=1 ttl=63 time=13.021 ms
+84 bytes from 192.168.10.12 icmp_seq=2 ttl=63 time=16.250 ms
+84 bytes from 192.168.10.12 icmp_seq=3 ttl=63 time=12.479 ms
+
+PC4> ping 192.168.20.11 -c 3
+
+84 bytes from 192.168.20.11 icmp_seq=1 ttl=64 time=3.911 ms
+84 bytes from 192.168.20.11 icmp_seq=2 ttl=64 time=1.343 ms
+84 bytes from 192.168.20.11 icmp_seq=3 ttl=64 time=1.854 ms
+
+PC4> ping 10.0.0.2 -c 3
+
+84 bytes from 10.0.0.2 icmp_seq=1 ttl=254 time=21.363 ms
+84 bytes from 10.0.0.2 icmp_seq=2 ttl=254 time=21.281 ms
+84 bytes from 10.0.0.2 icmp_seq=3 ttl=254 time=22.047 ms
+
+PC4> 

@@ -1,0 +1,18 @@
+enable
+configure terminal
+hostname R2
+interface Ethernet0/0
+ip address 10.0.0.2 255.255.255.248
+no shutdown
+exit
+interface Ethernet0/1
+ip address 10.0.26.1 255.255.255.252
+no shutdown
+exit
+router ospf 1
+router-id 2.2.2.2
+network 10.0.0.2 0.0.0.0 area 0
+network 10.0.26.1 0.0.0.0 area 2
+exit
+end
+write memory
